@@ -8,7 +8,7 @@ An entry for the [Late Line, Big Laugh](https://make.fun/bounty/u-adzinsyariif-l
 
 ## The entry
 
-> My alarm went off, my phone agreed with it, and my bed held a vote. I lost 2-1.
+> My alarm went off, my phone seconded it, and my bed called a vote. I lost 2-1 — the bed is still gloating.
 
 ## How it works
 
